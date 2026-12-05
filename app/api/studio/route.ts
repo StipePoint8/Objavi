@@ -111,8 +111,6 @@ export async function POST(request: Request) {
   try {
     sameOrigin(request);
     const s = await salonForOwner(await owner());
-    if (Number(request.headers.get('content-length') || 0) > 700000)
-      throw new InputError('Zahtjev je prevelik.', 413);
     const body = await boundedJson(request);
     const p = body.payload || {};
     let result: unknown = null;

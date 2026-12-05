@@ -46,7 +46,7 @@ npm run lint:app
 npm run build
 ```
 
-Uz pokrenuti `npm run demo`, u drugom terminalu pokrenite `npm run test:integration` (Python 3). Provjera se prijavljuje kroz lokalni Sites dodatak, koristi izmišljene podatke i briše svoje testne retke. Ogledni objekt koji je učitala ostaje u lokalnom R2. U provjerenom izdanju prošlo je 15 domenskih i 32 integracijske provjere, provjera tipova, lint aplikacije i build. `npm audit --omit=dev` nije prijavio poznate ranjivosti produkcijskih ovisnosti pri provjeri.
+Uz pokrenuti `npm run demo`, u drugom terminalu pokrenite `npm run test:integration` (Python 3). Provjera se prijavljuje kroz lokalni Sites dodatak, koristi izmišljene podatke i briše svoje testne retke. Ogledni objekt koji je učitala ostaje u lokalnom R2. U provjerenom izdanju prošlo je 15 domenskih i 32 integracijske provjere, provjera tipova, lint aplikacije i build. `npm audit` nije prijavio poznate ranjivosti u zaključanim produkcijskim ili razvojnim ovisnostima pri provjeri.
 
 ## Produkcijske usluge
 
